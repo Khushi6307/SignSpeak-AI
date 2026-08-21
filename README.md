@@ -74,7 +74,7 @@ python real_time_prediction.py
 - [x] LSTM-based sign classification
 - [ ] Larger vocabulary (using INCLUDE ISL dataset)
 - [ ] Text-to-Speech output
-- [ ] Two-way communication support
+
 
 ---
 
